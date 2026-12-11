@@ -1,3 +1,6 @@
+---
+description: "このワークフローの Go 構成（cmd/paste-formatted-date-alfred と internal/ の各パッケージ）、クエリの解析、依存関係、Configuration Builder の扱いを説明する。構造を変更する前や、どこに何を置くか判断するときに読む。"
+---
 # Architecture
 
 ## Overview
@@ -73,7 +76,8 @@ None. Every `internal/` package uses only the Go standard library
 ## Alfred Configuration Builder (`userconfigurationconfig`)
 
 Alfred 5 の Configuration Builder は `info.plist` の `userconfigurationconfig` キーで定義する。
-利用可能な全型・各キーの詳細は [`docs/configuration-builder.md`](configuration-builder.md) を参照。
+利用可能な全型・各キーの詳細は [`docs/alfred-workflow-notes/configuration-builder.md`](alfred-workflow-notes/configuration-builder.md)、
+このプロジェクトでの使い方は [`docs/configuration-builder.md`](configuration-builder.md) を参照。
 
 This workflow currently declares no Configuration Builder variables — the
 Python predecessor's `Use uv` and `Log Level` settings were scaffold
