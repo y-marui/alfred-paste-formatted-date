@@ -1,3 +1,6 @@
+---
+description: "date コマンドと date help の動作（日付の解決規則、書式の一覧、結果アイテムの項目）、データフロー、エラー処理、設定変数、性能などの制約を定義する。機能を追加・変更する前に読む。"
+---
 # Specification
 
 > Functional specification, behavior definition, and data flow for

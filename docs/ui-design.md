@@ -1,3 +1,6 @@
+---
+description: "Alfred の結果アイテム（title・subtitle・arg など）の構造と書式の規約（Unicode 絵文字の禁止、空・エラー表示、アイコン、標準のキー操作）と、date の結果行の表示例。結果行の表示を作る・変えるときに読む。"
+---
 # UI Design
 
 Alfred Script Filter workflows present results as a list of items in the Alfred
