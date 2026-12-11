@@ -1,3 +1,6 @@
+---
+description: "このワークフローのファイル単位の依存関係（エントリポイント、呼び出しの流れ、internal/ ごとの import 元、カスタマイズ時に変更するファイル）。コードを探索・変更する前に読む。"
+---
 # File Map
 
 > File-level dependency map for alfred-paste-formatted-date.
