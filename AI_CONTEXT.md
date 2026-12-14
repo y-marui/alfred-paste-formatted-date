@@ -17,7 +17,7 @@ AI はタスク開始時に以下の順で参照する:
 必要に応じて以下を参照する（順不同）:
 - `CONTRIBUTING.md`（PR・Issue ルール）
 - `docs/architecture.md`（モジュール・コンポーネント構造）
-- `docs/specification.md`（コマンドの動作）、`docs/file-map.md`（ファイル単位の依存関係）、`docs/ui-design.md`（結果アイテムの表示）
+- `docs/specification.md`（コマンドの動作）、`docs/ui-design.md`（結果アイテムの表示）
 - `docs/configuration-builder.md`（このプロジェクトの Configuration Builder の使い方。型リファレンスは `docs/alfred-workflow-notes/`）
 - `docs/alfred-gallery-readiness.md`（Alfred Gallery 提出基準のチェックリストと未対応項目）
 - `docs/applied-charter-principles.md`（憲章のまとめ全文）
